@@ -1,0 +1,11 @@
+<button  
+(click)="clickHandler()"
+    type="submit"
+    [disabled]="isDisable() || isLading()"
+    class="w-full flex justify-center items-center mb-5 bg-blue-900 text-white rounded-md p-2 disabled:opacity-30"
+    style="cursor: pointer;" [style.cursor]="(isDisable() || isLading()) ? '' : 'pointer'">
+    @if (isLading()) {
+        <div class="w-4 h-4 border-2 mr-2 border-white-500 border-t-transparent rounded-full inline-block animate-spin "></div>
+    }
+    {{text()}}
+</button>
